@@ -1,4 +1,4 @@
-# Les Peintres de l'Androy — voix off (version 1)
+# Ceux qui répondent au vent — voix off (version 2)
 
 Documentaire sur le projet PICAS. Durée de la voix off : environ 2 minutes.
 Les indications entre crochets sont pour le montage, elles ne sont pas lues.
@@ -8,36 +8,37 @@ Les indications entre crochets sont pour le montage, elles ne sont pas lues.
 **[Ouverture — plan serré sur des mains dans la terre rouge. Le vent se lève.]**
 
 Ici, dans l'Androy, le vent a un nom. On l'appelle le tiomena. Le vent rouge.
-Il arrive sans prévenir. Il emporte le sable, la terre, les graines. Il peint tout en rouge.
+Il arrive sans prévenir. Il emporte le sable, la terre, les graines. Il emporte le travail de toute une saison.
 
-**[Silence. Seulement le vent. Titre : LES PEINTRES DE L'ANDROY]**
+**[Silence. Seulement le vent. Titre : CEUX QUI RÉPONDENT AU VENT]**
 
-Mais ici, on a appris une chose. Le vent peint vite. Nous, nous peignons lentement. Mais nous peignons pour longtemps.
+Le vent est fort. Mais ici, les gens sont patients. Le vent passe vite. Nous, nous restons.
 
 **[Les brise-vents — un paysan plante une haie face au vent]**
 
-Le premier coup de pinceau, c'est une ligne d'arbres. Une haie, plantée face au vent.
-Elle ne l'arrête pas. Elle le calme. Et derrière elle, la terre reste à sa place.
+D'abord, on a planté des arbres. Une ligne d'arbres, face au vent.
+Ils ne l'arrêtent pas. Ils le calment. Et derrière eux, la terre reste à sa place.
 
 **[Le sol — une paysanne prend une poignée de terre sombre]**
 
-Le deuxième coup de pinceau, c'est la terre elle-même. On la nourrit, on la couvre, on la protège du soleil.
-Une terre vivante garde l'eau, même quand la pluie se fait attendre.
+Ensuite, on s'est occupé de la terre. On la nourrit, on la couvre, on la protège du soleil.
+Une terre nourrie garde l'eau, même quand la pluie se fait attendre.
 
 **[Les semences — une réserve de graines, des mains qui trient]**
 
 Et puis il y a les graines. Des semences choisies pour tenir quand le ciel reste sec.
 Chaque saison, on en garde une partie. Pour la prochaine. Pour le voisin.
 
-**[La toile — vue de drone : l'ocre et les taches de vert]**
+**[Vue de drone — la terre rouge et les champs verts]**
 
-Vu d'en haut, l'Androy ressemble à un tableau. Du rouge, de l'ocre… et des taches de vert, qui grandissent, d'année en année.
-Ce tableau, ce n'est pas un seul peintre qui l'a fait. Ce sont de nombreuses mains.
+Vu d'en haut, la terre rouge n'est plus seule. Le vert pousse, champ après champ, année après année.
+Ce vert, ce n'est pas une seule personne qui l'a fait pousser. Ce sont de nombreuses mains.
 
 **[La transmission — un paysan montre à son voisin ; un enfant plante]**
 
-Le projet PICAS nous a donné des pinceaux. Dans deux ans, il s'en ira.
-Mais les pinceaux, eux, resteront. Et ceux qui savent peindre apprendront à ceux qui ne savent pas encore.
+Le projet PICAS nous a apporté des outils et des conseils. Dans deux ans, il s'en ira.
+Mais ce que nous avons appris, personne ne pourra nous l'enlever.
+Nos parents nous ont appris à garder les zébus. Nous apprendrons à nos enfants à garder la terre.
 
 **[Final — le vent souffle fort, la haie tient. Lumière de fin de journée.]**
 
@@ -46,4 +47,4 @@ Mais maintenant, il trouvera quelqu'un pour lui répondre.
 
 **[Silence]**
 
-En vert.
+Et cette fois, la terre restera.
