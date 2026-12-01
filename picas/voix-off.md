@@ -1,6 +1,6 @@
 # Les Peintres de l'Androy — voix off (version 1)
 
-Documentaire sur le projet Picasso. Durée de la voix off : environ 2 minutes.
+Documentaire sur le projet PICAS. Durée de la voix off : environ 2 minutes.
 Les indications entre crochets sont pour le montage, elles ne sont pas lues.
 
 ---
@@ -36,7 +36,7 @@ Ce tableau, ce n'est pas un seul peintre qui l'a fait. Ce sont de nombreuses mai
 
 **[La transmission — un paysan montre à son voisin ; un enfant plante]**
 
-Le projet Picasso nous a donné des pinceaux. Dans deux ans, il s'en ira.
+Le projet PICAS nous a donné des pinceaux. Dans deux ans, il s'en ira.
 Mais les pinceaux, eux, resteront. Et ceux qui savent peindre apprendront à ceux qui ne savent pas encore.
 
 **[Final — le vent souffle fort, la haie tient. Lumière de fin de journée.]**
