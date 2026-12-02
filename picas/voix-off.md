@@ -20,17 +20,17 @@ Mais rester ne suffit pas. Il a fallu apprendre à répondre au vent.
 
 **[Les brise-vents — un paysan plante une haie face au vent]**
 
-Notre première réponse : des arbres. Une ligne d'arbres, face au vent.
+Alors nous avons planté des arbres. Une ligne d'arbres, face au vent.
 Ils ne l'arrêtent pas. Ils le calment. Et derrière eux, la terre reste à sa place.
 
 **[Le sol — une paysanne prend une poignée de terre sombre]**
 
-Notre deuxième réponse : la terre. On la nourrit, on la couvre, on la protège du soleil.
+Mais les arbres ne suffisent pas. La terre aussi a besoin de soins. On la nourrit, on la couvre, on la protège du soleil.
 Une terre nourrie garde l'eau, même quand la pluie se fait attendre.
 
 **[Les semences — une réserve de graines, des mains qui trient]**
 
-Notre troisième réponse : les graines. Des semences choisies pour tenir quand le ciel reste sec.
+Et une terre en bonne santé a besoin de bonnes graines. Des semences choisies pour tenir quand le ciel reste sec.
 Chaque saison, on en garde une partie. Pour la prochaine. Pour le voisin.
 
 **[Vue de drone — la terre rouge et les champs verts]**

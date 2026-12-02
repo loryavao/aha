@@ -27,24 +27,24 @@ Saingy tsy ampy ny mijanona fotsiny. Tsy maintsy nianatra namaly ny rivotra izah
 
 **[Les brise-vents — un paysan plante une haie face au vent]**
 
-Ny valinay voalohany: hazo. Hazo milahatra, nambolenay manatrika ny rivotra.
-*Notre première réponse : des arbres. Des arbres en rangée, plantés face au vent.*
+Koa namboly hazo izahay. Hazo milahatra, manatrika ny rivotra.
+*Alors nous avons planté des arbres. Des arbres en rangée, face au vent.*
 
 Tsy manakana azy tanteraka ireo hazo ireo, fa mampitony azy. Ary ao ambadik'ireo hazo ireo, mijanona amin'ny toerany ny tany.
 *Ces arbres ne l'arrêtent pas complètement, mais ils le calment. Et derrière ces arbres, la terre reste à sa place.*
 
 **[Le sol — une paysanne prend une poignée de terre sombre]**
 
-Ny valinay faharoa: ny tany. Omenay zezika, saronanay, ary arovanay amin'ny hainandro.
-*Notre deuxième réponse : la terre. Nous lui donnons de l'engrais, nous la couvrons, et nous la protégeons de la chaleur du soleil.*
+Tsy ampy anefa ny hazo. Mila karakaraina koa ny tany. Omenay zezika, saronanay, ary arovanay amin'ny hainandro.
+*Mais les arbres ne suffisent pas. La terre aussi a besoin de soins. Nous lui donnons de l'engrais, nous la couvrons, et nous la protégeons de la chaleur du soleil.*
 
 Ny tany voakarakara tsara dia mitahiry rano, na dia ela vao avy aza ny orana.
 *Une terre bien soignée garde l'eau, même si la pluie tarde à venir.*
 
 **[Les semences — une réserve de graines, des mains qui trient]**
 
-Ny valinay fahatelo: ny voa. Voa nofantenana mba hahatanty ny hain-tany.
-*Notre troisième réponse : les graines. Des graines choisies pour résister à la sécheresse.*
+Ary ny tany salama dia mila voa tsara. Voa nofantenana mba hahatanty ny hain-tany.
+*Et une terre en bonne santé a besoin de bonnes graines. Des graines choisies pour résister à la sécheresse.*
 
 Isaky ny taom-pambolena, mitahiry ampahany izahay. Ho an'ny taom-pambolena manaraka. Ho an'ny mpifanolo-bodirindrina.
 *À chaque saison, nous en gardons une partie. Pour la saison suivante. Pour le voisin.*
