@@ -20,26 +20,31 @@ Tonga tampoka izy. Entiny ny fasika, ny tany, ny voa. Entiny avokoa ny vokatry n
 Mahery ny rivotra. Nefa eto, mahari-pery ny olona. Mandalo haingana ny rivotra. Izahay kosa, mijanona.
 *Le vent est fort. Mais ici, les gens sont endurants. Le vent passe vite. Nous, par contre, nous restons.*
 
+**[Transition — un paysan, immobile au bord de son champ, regarde le vent passer]**
+
+Saingy tsy ampy ny mijanona fotsiny. Tsy maintsy nianatra namaly ny rivotra izahay.
+*Mais rester ne suffit pas. Nous avons dû apprendre à répondre au vent.*
+
 **[Les brise-vents — un paysan plante une haie face au vent]**
 
-Voalohany indrindra, namboly hazo izahay. Hazo milahatra, manatrika ny rivotra.
-*Tout d'abord, nous avons planté des arbres. Des arbres en rangée, face au vent.*
+Ny valinay voalohany: hazo. Hazo milahatra, nambolenay manatrika ny rivotra.
+*Notre première réponse : des arbres. Des arbres en rangée, plantés face au vent.*
 
 Tsy manakana azy tanteraka ireo hazo ireo, fa mampitony azy. Ary ao ambadik'ireo hazo ireo, mijanona amin'ny toerany ny tany.
 *Ces arbres ne l'arrêtent pas complètement, mais ils le calment. Et derrière ces arbres, la terre reste à sa place.*
 
 **[Le sol — une paysanne prend une poignée de terre sombre]**
 
-Avy eo, nokarakarainay ny tany. Omenay zezika, saronanay, ary arovanay amin'ny hainandro.
-*Ensuite, nous avons pris soin de la terre. Nous lui donnons de l'engrais, nous la couvrons, et nous la protégeons de la chaleur du soleil.*
+Ny valinay faharoa: ny tany. Omenay zezika, saronanay, ary arovanay amin'ny hainandro.
+*Notre deuxième réponse : la terre. Nous lui donnons de l'engrais, nous la couvrons, et nous la protégeons de la chaleur du soleil.*
 
 Ny tany voakarakara tsara dia mitahiry rano, na dia ela vao avy aza ny orana.
 *Une terre bien soignée garde l'eau, même si la pluie tarde à venir.*
 
 **[Les semences — une réserve de graines, des mains qui trient]**
 
-Ary misy koa ny voa. Voa nofantenana mba hahatanty ny hain-tany.
-*Et il y a aussi les graines. Des graines choisies pour résister à la sécheresse.*
+Ny valinay fahatelo: ny voa. Voa nofantenana mba hahatanty ny hain-tany.
+*Notre troisième réponse : les graines. Des graines choisies pour résister à la sécheresse.*
 
 Isaky ny taom-pambolena, mitahiry ampahany izahay. Ho an'ny taom-pambolena manaraka. Ho an'ny mpifanolo-bodirindrina.
 *À chaque saison, nous en gardons une partie. Pour la saison suivante. Pour le voisin.*

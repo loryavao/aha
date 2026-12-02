@@ -14,19 +14,23 @@ Il arrive sans prévenir. Il emporte le sable, la terre, les graines. Il emporte
 
 Le vent est fort. Mais ici, les gens sont patients. Le vent passe vite. Nous, nous restons.
 
+**[Transition — un paysan, immobile au bord de son champ, regarde le vent passer]**
+
+Mais rester ne suffit pas. Il a fallu apprendre à répondre au vent.
+
 **[Les brise-vents — un paysan plante une haie face au vent]**
 
-D'abord, on a planté des arbres. Une ligne d'arbres, face au vent.
+Notre première réponse : des arbres. Une ligne d'arbres, face au vent.
 Ils ne l'arrêtent pas. Ils le calment. Et derrière eux, la terre reste à sa place.
 
 **[Le sol — une paysanne prend une poignée de terre sombre]**
 
-Ensuite, on s'est occupé de la terre. On la nourrit, on la couvre, on la protège du soleil.
+Notre deuxième réponse : la terre. On la nourrit, on la couvre, on la protège du soleil.
 Une terre nourrie garde l'eau, même quand la pluie se fait attendre.
 
 **[Les semences — une réserve de graines, des mains qui trient]**
 
-Et puis il y a les graines. Des semences choisies pour tenir quand le ciel reste sec.
+Notre troisième réponse : les graines. Des semences choisies pour tenir quand le ciel reste sec.
 Chaque saison, on en garde une partie. Pour la prochaine. Pour le voisin.
 
 **[Vue de drone — la terre rouge et les champs verts]**
